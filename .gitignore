@@ -15,6 +15,9 @@ build/
 # HuggingFace model cache (large, re-downloadable)
 .cache/
 
+# Embedding cache — generated locally, vault-specific, no need to commit
+vault/.embedding_cache/
+
 # OS
 .DS_Store
 Thumbs.db
