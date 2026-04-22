@@ -1,0 +1,14 @@
+# ClaudeBrain dependencies
+
+# Anthropic Claude API
+anthropic>=0.40.0
+
+# Sentence Transformers — bi-encoder (all-MiniLM-L6-v2) + cross-encoder
+# Pulls in torch, transformers, and huggingface_hub automatically
+sentence-transformers>=3.0.0
+
+# Numerical ops for cosine similarity
+numpy>=1.26.0
+
+# .env file support (ANTHROPIC_API_KEY)
+python-dotenv>=1.0.0
